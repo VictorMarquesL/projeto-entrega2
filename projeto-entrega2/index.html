@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entrega 2 - CSS Avançado</title>
+
+  <!-- CSS -->
+<link rel="stylesheet" href="css/reset.css" />
+<link rel="stylesheet" href="css/variables.css" />
+<link rel="stylesheet" href="css/typography.css" />
+<link rel="stylesheet" href="css/layout.css" />
+<link rel="stylesheet" href="css/components.css" />
+<link rel="stylesheet" href="css/utilities.css" />
+
+</head>
+<body>
+
+  <!-- 🔹 Navbar -->
+  <nav class="navbar">
+    <h1>Meu Portfólio</h1>
+    <div class="menu-toggle">☰</div>
+    <ul>
+      <li><a href="#">Início</a></li>
+      <li><a href="#">Projetos</a></li>
+      <li><a href="#">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- 🔹 Cabeçalho -->
+  <header class="text-center p-2">
+    <h2>Bem-vindo ao Meu Projeto</h2>
+    <p>Interface moderna, responsiva e acessível criada com CSS3.</p>
+  </header>
+
+  <!-- 🔹 Container principal -->
+  <main class="container">
+    <!-- Card 1 -->
+    <div class="card">
+      <h3>Projeto 1</h3>
+      <p>Descrição breve do projeto com uso de grid e flexbox.</p>
+      <button class="btn">Ver mais</button>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <h3>Projeto 2</h3>
+      <p>Exemplo de card responsivo com espaçamento modular.</p>
+      <button class="btn">Ver mais</button>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <h3>Projeto 3</h3>
+      <p>Utiliza variáveis CSS para cores e tipografia.</p>
+      <button class="btn">Ver mais</button>
+    </div>
+  </main>
+
+  <!-- 🔹 Seção de Formulário -->
+  <section class="p-2">
+    <h2 class="text-center">Fale Comigo</h2>
+    <form class="p-2" onsubmit="return false">
+      <label for="nome">Nome</label><br>
+      <input type="text" id="nome" placeholder="Seu nome" required><br><br>
+
+      <label for="email">Email</label><br>
+      <input type="email" id="email" placeholder="Seu email" required><br><br>
+
+      <label for="msg">Mensagem</label><br>
+      <textarea id="msg" rows="4" placeholder="Digite sua mensagem"></textarea><br><br>
+
+      <button class="btn" type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- 🔹 Alert exemplo -->
+  <div class="alert text-center">Este é um alerta de exemplo.</div>
+
+  <!-- 🔹 Rodapé -->
+  <footer class="text-center p-2">
+    <p>© 2025 - Desenvolvido por Victor</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
